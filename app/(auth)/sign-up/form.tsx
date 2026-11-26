@@ -49,8 +49,8 @@ export function SignUpForm() {
       toast.error(error.message || 'Could not create your account');
       return;
     }
-    toast.success('Account created! Please sign in to continue.');
-    router.push('/sign-in');
+    toast.success('Account created! Welcome to FixMate.');
+    router.push('/dashboard');
     router.refresh();
   }
 
